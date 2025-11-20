@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KidsCodingHub - منهج احترافي لبرمجة Scratch 3</title>
+    <meta name="description" content="دورة Scratch 3 للأطفال والمراهقين، منهج متدرج لتعليم البرمجة بطريقة ممتعة وتفاعلية. ثلاثة مستويات احترافية لتطوير مهارات البرمجة والإبداع.">
+    <meta name="keywords" content="برمجة للأطفال, Scratch 3, تعليم البرمجة, KidsCodingHub, كورس برمجة">
+    <meta name="author" content="KidsCodingHub">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="KidsCodingHub - منهج احترافي لبرمجة Scratch 3">
+    <meta property="og:description" content="دورة Scratch 3 للأطفال والمراهقين، منهج متدرج لتعليم البرمجة بطريقة ممتعة وتفاعلية">
+    <meta property="og:image" content="images\apple-touch-icon.png">
+    <meta property="og:url" content="https://fatoomnoour.github.io/KidsCodingHub-Scratch3_Course/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images\apple-touch-icon.png">
+    <link rel="apple-touch-icon" href="images\apple-touch-icon.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Course",
+      "name": "منهج احترافي لبرمجة Scratch 3",
+      "description": "دورة احترافية مكونة من ثلاثة مستويات لتعليم برمجة Scratch 3 للأطفال والمراهقين",
+      "provider": {
+        "@type": "Organization",
+        "name": "KidsCodingHub",
+        "url": "https://www.kidscodinghub.it.com/"
+      },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online",
+        "instructor": {
+          "@type": "Person",
+          "name": "KidsCodingHub Team"
+        }
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loader">
+            <img src="images\apple-touch-icon.png" alt="KidsCodingHub Logo">
+            <div class="loading-text">جاري التحميل...</div>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Background Elements -->
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="images\apple-touch-icon.png" alt="KidsCodingHub Logo" class="logo">
+                <h1 class="site-title"><span class="kids">Kids</span><span class="coding">Coding</span><span class="hub">Hub</span></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#overview" target="_self">نبذة عن الدورة</a></li>
+                    <li><a href="#curriculum" target="_self">المنهج الدراسي</a></li>
+                    <li><a href="#levels" target="_self">المستويات</a></li>
+                    <li><a href="#benefits" target="_self">الفوائد</a></li>
+                    <li><a href="#register" target="_self">التسجيل</a></li>
+                    <li><a href="#contact" target="_self">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="dark-mode-toggle" aria-label="تبديل الوضع الليلي">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" aria-label="فتح القائمة">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-on-scroll">منهج احترافي لبرمجة Scratch 3</h1>
+                <p class="hero-subtitle animate-on-scroll">تصميم منهج متدرج لتعليم البرمجة للأطفال والمراهقين</p>
+                <div class="hero-stats">
+                    <div class="stat-item animate-on-scroll">
+                        <span class="stat-number" data-target="3">0</span>
+                        <span class="stat-label">مستويات</span>
+                    </div>
+                    <div class="stat-item animate-on-scroll">
+                        <span class="stat-number" data-target="24">0</span>
+                        <span class="stat-label">جلسة تعليمية</span>
+                    </div>
+                    <div class="stat-item animate-on-scroll">
+                        <span class="stat-number" data-target="18">6-</span>
+                        <span class="stat-label">سن</span>
+                    </div>
+                </div>
+                <a href="#register" class="btn btn-primary animate-on-scroll" target="_self">سجّل الآن</a>
+            </div>
+            <div class="hero-image parallax-image">
+                <img src="images\scratch-3-course.png" alt="Scratch 3 Programming">
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Courses Section -->
+    <section class="section section-alt other-courses">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">دوراتنا الأخرى</h2>
+            <div class="courses-grid">
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images\scratch-jr-course.png" alt="ScratchJr Course">
+                    </div>
+                    <div class="course-content">
+                        <h3>دورة ScratchJr</h3>
+                        <p>مقدمة في البرمجة للأطفال الصغار</p>
+                        <a href="https://fatoomnoour.github.io/KidsCodingHub-ScratchJr_Course/" target="_blank" class="btn btn-outline">اكتشف الدورة</a>
+                    </div>
+                </div>
+                
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images\app-inventor-course.png" alt="App Inventor Course">
+                    </div>
+                    <div class="course-content">
+                        <h3>دورة App Inventor</h3>
+                        <p>تصميم تطبيقات الموبايل للأطفال</p>
+                        <a href="https://fatoomnoour.github.io/kidscodinghub-appinventor/" target="_blank" class="btn btn-outline">اكتشف الدورة</a>
+                    </div>
+                </div>
+                
+                <div class="course-card animate-on-scroll">
+                    <div class="course-image">
+                        <img src="images\python-course.png" alt="Python Course">
+                    </div>
+                    <div class="course-content">
+                        <h3>دورة Python</h3>
+                        <p>تعلم برمجة بايثون خطوة بخطوة</p>
+                        <a href="https://fatoomnoour.github.io/KidsCodingHub-PythonCourse/" target="_blank" class="btn btn-outline">اكتشف الدورة</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">نبذة عن الدورة</h2>
+            <div class="overview-content">
+                <div class="overview-text animate-on-scroll">
+                    <p>في عالم يتشكل بوتيرة متسارعة من خلال التقدم التكنولوجي، لم تعد البرمجة مجرد مهارة تقنية متخصصة، بل تحولت إلى لغة عالمية جديدة وأداة أساسية للتعبير والإبداع وحل المشكلات.</p>
+                    <p>منصة Scratch 3.0 هي أداة رائدة ومبتكرة، صممت خصيصًا لتعليم مبادئ البرمجة بطريقة مرئية ومرحة، تناسب الفئة العمرية من 6 إلى 18 عامًا. تعتمد Scratch على أسلوب البرمجة الكتلية (Block-based Programming)، حيث يقوم الطلاب بسحب وإفلات كتل برمجية ملونة ومصممة بشكل ذكي لتتناسب مع بعضها البعض.</p>
+                    <p>تهدف هذه الدورة إلى تقديم تصميم منهجي متكامل ومتدرج لتعليم برمجة Scratch 3.0، مصمم خصيصًا لتلبية متطلبات دورة احترافية مكونة من ثلاثة مستويات، يضم كل مستوى ثماني جلسات تعليمية، مدة كل جلسة منها ساعة واحدة.</p>
+                </div>
+                <div class="overview-image animate-on-scroll">
+                    <img src="images\scratch-3-course.png" alt="Scratch 3 Interface">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Section -->
+    <section id="curriculum" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">المنهج الدراسي</h2>
+            <p class="section-intro animate-on-scroll">تم تصميم المنهج بناءً على أفضل الممارسات التربوية، وباستلهام من مصادر عالمية رائدة مثل منهج "Creative Computing Curriculum" من جامعة هارفارد، ومشاريع Code Club من مؤسسة Raspberry Pi.</p>
+            
+            <div class="curriculum-tabs animate-on-scroll">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="principles">الأسس التربوية</button>
+                    <button class="tab-btn" data-tab="approach">المنهجية</button>
+                    <button class="tab-btn" data-tab="assessment">التقييم</button>
+                </div>
+                
+                <div class="tab-content">
+                    <div class="tab-pane active" id="principles">
+                        <div class="principle-cards">
+                            <div class="principle-card animate-on-scroll">
+                                <div class="principle-icon">
+                                    <i class="fas fa-hands"></i>
+                                </div>
+                                <h3>التعلم من خلال الممارسة والإنشاء</h3>
+                                <p>يتم دمج المفاهيم البرمجية بشكل طبيعي ضمن سياق مشاريع إبداعية ومحفزة مثل تصميم ألعاب الفيديو، أو إنشاء رسوم متحركة، أو بناء قصص تفاعلية.</p>
+                            </div>
+                            <div class="principle-card animate-on-scroll">
+                                <div class="principle-icon">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <h3>الإبداع الموجه والتدرج في التعقيد</h3>
+                                <p>يبدأ المنهج بمشاريع بسيطة ومحددة الخطوات، ومع تقدم الطلاب في المستويات، تزداد حرية الطلاب في اتخاذ القرارات الإبداعية، وتزداد تعقيد المشاريع المطلوبة بشكل تدريجي.</p>
+                            </div>
+                            <div class="principle-card animate-on-scroll">
+                                <div class="principle-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <h3>تنمية التفكير الحسابي</h3>
+                                <p>يهدف المنهج إلى تدريب عقول الطلاب على طريقة جديدة في التفكير من خلال دمج عناصر التفكير الحسابي – مثل التجزئة، وتحديد الأنماط، والتجريد، وتصميم الخوارزميات.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="approach">
+                        <div class="approach-content">
+                            <div class="approach-item animate-on-scroll">
+                                <h3>المشاريع الإبداعية</h3>
+                                <p>يتم تقديم المفاهيم البرمجية من خلال مشاريع إبداعية ومحفزة مثل تصميم ألعاب الفيديو، أو إنشاء رسوم متحركة، أو بناء قصص تفاعلية.</p>
+                            </div>
+                            <div class="approach-item animate-on-scroll">
+                                <h3>التعلم الموجه</h3>
+                                <p>يتم توفير تمارين إضافية في كل جلسة تقريبًا، وهي أداة استراتيجية للتمايز التعليمي وتلبية احتياجات الطلاب المختلفين.</p>
+                            </div>
+                            <div class="approach-item animate-on-scroll">
+                                <h3>البيئة التعليمية الإيجابية</h3>
+                                <p>يتم التركيز على خلق بيئة تعليمية إيجابية ومحفزة، حيث يشعر جميع الطلاب بالراحة في التجربة والخطأ.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="assessment">
+                        <div class="assessment-content">
+                            <div class="assessment-item animate-on-scroll">
+                                <h3>التقييم المستمر</h3>
+                                <p>يكون التقييم مستمرًا وغير رسمي في معظمه، من خلال ملاحظة مدى تقدم الطلاب في مشاريعهم، وقدرتهم على شرح الكود الذي كتبوه، ومشاركتهم في المناقشات.</p>
+                            </div>
+                            <div class="assessment-item animate-on-scroll">
+                                <h3>المشاريع النهائية</h3>
+                                <p>في نهاية كل مستوى، يتم تقييم المشروع النهائي كمؤشر على إتقان المفاهيم الرئيسية للمستوى.</p>
+                            </div>
+                            <div class="assessment-item animate-on-scroll">
+                                <h3>العرض والتواصل</h3>
+                                <p>يتم تشجيع الطلاب على عرض مشاريعهم وشرحها للزملاء، مما يعزز مهارات التواصل والثقة بالنفس.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Levels Section -->
+    <section id="levels" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">المستويات التعليمية</h2>
+            <p class="section-intro animate-on-scroll">الدورة مكونة من ثلاثة مستويات، كل مستوى يضم ثماني جلسات تعليمية، مدة كل جلسة ساعة واحدة.</p>
+            
+            <div class="levels-container">
+                <div class="level-card animate-on-scroll">
+                    <div class="level-header">
+                        <h3>المستوى الأول</h3>
+                        <span class="level-subtitle">أساسيات الإبداع</span>
+                    </div>
+                    <div class="level-content">
+                        <p>يهدف المستوى الأول إلى إرساء أساس متين وفهم بديهي لبيئة Scratch 3.0 ومبادئ البرمجة المرئية. التركيز في هذا المستوى ليس على تعقيد الكود، بل على بناء ثقة الطلاب بأنفسهم.</p>
+                        <ul class="level-topics">
+                            <li>مقدمة لواجهة Scratch</li>
+                            <li>رسوم متحركة بسيطة وقصص قصيرة</li>
+                            <li>استخدام الأحداث</li>
+                            <li>فناني الرسوم المتحركة</li>
+                            <li>اصنع قلمك الرقمي</li>
+                            <li>تفاعل مع المستخدم</li>
+                            <li>التحكم في التكرار والاختيار</li>
+                            <li>مشروع المستوى الأول: قصتي التفاعلية</li>
+                        </ul>
+                    </div>
+                    <div class="level-footer">
+                        <span class="level-sessions">8 جلسات</span>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+                
+                <div class="level-card animate-on-scroll">
+                    <div class="level-header">
+                        <h3>المستوى الثاني</h3>
+                        <span class="level-subtitle">عمق البرمجة والمنطق</span>
+                    </div>
+                    <div class="level-content">
+                        <p>بعد إتقان الأساسيات، ينتقل الطلاب في المستوى الثاني إلى الغوص في أعماق البرمجة المنطقية. يركز هذا المستوى على المفاهيم التي تشكل العمود الفقري لأي لغة برمجة.</p>
+                        <ul class="level-topics">
+                            <li>ما هي المتغيرات؟</li>
+                            <li>الحلقات والتكرار المتقدم</li>
+                            <li>الشروط المنطقية المتقدمة</li>
+                            <li>اصنع لعبتك الأولى: بينج بونج</li>
+                            <li>مقدمة في الاستنساخ</li>
+                            <li>رسام المتاهة</li>
+                            <li>مقدمة في القوائم</li>
+                            <li>مشروع المستوى الثاني: لعبة منصات بسيطة</li>
+                        </ul>
+                    </div>
+                    <div class="level-footer">
+                        <span class="level-sessions">8 جلسات</span>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+                
+                <div class="level-card animate-on-scroll">
+                    <div class="level-header">
+                        <h3>المستوى الثالث</h3>
+                        <span class="level-subtitle">نحو الاحتراف والإبداع المتقدم</span>
+                    </div>
+                    <div class="level-content">
+                        <p>في المستوى الثالث والأخير، يتم دفع الطلاب إلى حدود إمكانياتهم الإبداعية والبرمجية في Scratch. يركز هذا المستوى على المفاهيم المتقدمة التي تسمح بإنشاء مشاريع احترافية ومعقدة.</p>
+                        <ul class="level-topics">
+                            <li>الذكاء الاصطناعي البسيط: لعبة باك مان</li>
+                            <li>المحاكاة الفيزيائية: الجاذبية</li>
+                            <li>الرياضيات المرئية والأنماط</li>
+                            <li>الحوسبة الرياضية: الآلة الحاسبة</li>
+                            <li>البرمجة الموسيقية</li>
+                            <li>ربط العالم المادي: كاميرا الويب</li>
+                            <li>مشاريع مفتوحة ومشاركة الأفكار</li>
+                            <li>عرض المشاريع النهائية وحفل التخرج</li>
+                        </ul>
+                    </div>
+                    <div class="level-footer">
+                        <span class="level-sessions">8 جلسات</span>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">فوائد تعلم البرمجة مع Scratch</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>تنمية الإبداع</h3>
+                    <p>Scratch تسمح للأطفال بتحويل أفكارهم الإبداعية إلى قصص وألعاب ورسوم متحركة تفاعلية.</p>
+                </div>
+                
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>مهارات حل المشكلات</h3>
+                    <p>يتعلم الأطفال كيفية تقسيم المشكلات المعقدة إلى أجزاء أصغر وإيجاد حلول إبداعية لها.</p>
+                </div>
+                
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>التفكير الحسابي</h3>
+                    <p>يكتسب الأطفال مهارات التفكير الحسابي مثل التجزئة، وتحديد الأنماط، والتجريد، وتصميم الخوارزميات.</p>
+                </div>
+                
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>التعاون والتواصل</h3>
+                    <p>من خلال مشاركة المشاريع والعمل الجماعي، يتعلم الأطفال مهارات التواصل والتعاون الفعال.</p>
+                </div>
+                
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>أساس قوي للبرمجة</h3>
+                    <p>Scratch توفر أساسًا قويًا لمفاهيم البرمجة التي يمكن تطبيقها في لغات البرمجة الأخرى في المستقبل.</p>
+                </div>
+                
+                <div class="benefit-card animate-on-scroll">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>الثقة بالنفس</h3>
+                    <p>إنشاء مشاريع ناجحة يعزز ثقة الأطفال بأنفسهم ويشجعهم على استكشاف المزيد من التحديات.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register Section -->
+    <section id="register" class="section">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">سجّل في دورة Scratch 3</h2>
+            <p class="section-intro animate-on-scroll">انضم إلى رحلتنا الممتعة في عالم البرمجة واكتشف إمكانيات طفلك الإبداعية!</p>
+            
+            <div class="register-container">
+                <div class="register-form animate-on-scroll">
+                    <form id="registration-form">
+                        <div class="form-group">
+                            <label for="parent-name">اسم ولي الأمر</label>
+                            <input type="text" id="parent-name" name="parent-name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="child-name">اسم الطفل</label>
+                            <input type="text" id="child-name" name="child-name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="child-age">عمر الطفل</label>
+                            <input type="number" id="child-age" name="child-age" min="6" max="18" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="level">المستوى المطلوب</label>
+                            <select id="level" name="level" required>
+                                <option value="" disabled selected>اختر المستوى</option>
+                                <option value="beginner">المستوى الأول: أساسيات الإبداع</option>
+                                <option value="intermediate">المستوى الثاني: عمق البرمجة والمنطق</option>
+                                <option value="advanced">المستوى الثالث: نحو الاحتراف والإبداع المتقدم</option>
+                                <option value="all">الدورة الكاملة (الثلاثة مستويات)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">رسالة إضافية (اختياري)</label>
+                            <textarea id="message" name="message" rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+                    </form>
+                </div>
+                
+                <div class="register-info">
+                    <div class="info-card animate-on-scroll">
+                        <h3>لماذا تختار KidsCodingHub؟</h3>
+                        <ul>
+                            <li>منهج معتمد من جامعة هارفارد</li>
+                            <li>مدربون متخصصون في تعليم الأطفال</li>
+                            <li>مجموعات صغيرة لضمان التركيز الفردي</li>
+                            <li>مشروع نهائي لكل مستوى</li>
+                            <li>شهادة إتمام معتمدة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card animate-on-scroll">
+                        <h3>معلومات الدورة</h3>
+                        <ul>
+                            <li>المدة: 8 جلسات لكل مستوى</li>
+                            <li>مدة الجلسة: ساعة واحدة</li>
+                            <li>السن المناسبة: 6-18 سنة</li>
+                            <li>المتطلبات: حاسوب مع اتصال بالإنترنت</li>
+                            <li>اللغة: العربية</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="contact-info animate-on-scroll">
+                        <p>للاستفسار، تواصل معنا عبر:</p>
+                        <a href="https://wa.me/+201097430973" class="contact-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i> +20 109 743 0973
+                        </a>
+                        <a href="mailto:kidscodinghub1512@gmail.com" class="contact-link" target="_blank">
+                            <i class="fas fa-envelope"></i> kidscodinghub1512@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title animate-on-scroll">تواصل معنا</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item animate-on-scroll">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>البريد الإلكتروني</h3>
+                            <a href="mailto:kidscodinghub1512@gmail.com" target="_blank">kidscodinghub1512@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item animate-on-scroll">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h3>واتساب</h3>
+                            <a href="https://wa.me/+201097430973" target="_blank">+20 109 743 0973</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item animate-on-scroll">
+                        <i class="fas fa-globe"></i>
+                        <div>
+                            <h3>مواقعنا الإلكترونية</h3>
+                            <ul>
+                                <li><a href="https://fatoomnoour.github.io/KidsCodingHub-ScratchJr_Course/" target="_blank">دورة ScratchJr</a></li>
+                                <li><a href="https://fatoomnoour.github.io/kidscodinghub-appinventor/" target="_blank">دورة App Inventor</a></li>
+                                <li><a href="https://fatoomnoour.github.io/KidsCodingHub-PythonCourse/" target="_blank">دورة Python</a></li>
+                                <li><a href="https://www.kidscodinghub.it.com/" target="_blank">مدونتنا</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links animate-on-scroll">
+                    <h3>تابعنا على وسائل التواصل الاجتماعي</h3>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/company/kidscdinghub" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@fatmanour1512" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://wa.me/+201097430973" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="images\apple-touch-icon.png" alt="KidsCodingHub Logo">
+                    <h3><span class="kids">Kids</span><span class="coding">Coding</span><span class="hub">Hub</span></h3>
+                    <p>بناء جيل جديد من المبدعين والمفكرين الرقميين</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#overview" target="_self">نبذة عن الدورة</a></li>
+                        <li><a href="#curriculum" target="_self">المنهج الدراسي</a></li>
+                        <li><a href="#levels" target="_self">المستويات</a></li>
+                        <li><a href="#benefits" target="_self">الفوائد</a></li>
+                        <li><a href="#register" target="_self">التسجيل</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:kidscodinghub1512@gmail.com" target="_blank">kidscodinghub1512@gmail.com</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/+201097430973" target="_blank">+20 109 743 0973</a></li>
+                        <li><i class="fas fa-globe"></i> <a href="https://www.kidscodinghub.it.com/" target="_blank">www.kidscodinghub.it.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 KidsCodingHub. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/+201097430973" class="whatsapp-float" target="_blank" aria-label="تواصل معنا عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Notification Container -->
+    <div class="notification-container" id="notification-container"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
